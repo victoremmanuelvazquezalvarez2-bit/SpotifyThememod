@@ -21,7 +21,7 @@ public class BundledThemesTest {
                 count++;
             }
         }
-        assertEquals("28 adapted palettes plus the regular default", 29, count);
+        assertEquals("29 adapted palettes plus the regular default", 30, count);
         assertTrue("The regular Catppuccin Mocha palette remains bundled", ids.contains("catppuccin-mocha"));
         assertFalse("The Mocha Mauve palette is excluded from the bundled catalog",
                 ids.contains("catppuccin-mocha-mauve"));
