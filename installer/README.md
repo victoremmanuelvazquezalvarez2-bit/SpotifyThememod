@@ -9,7 +9,7 @@ bash install.sh --root --check
 bash install.sh --root
 ```
 
-This installs the bundled release APK and enables/scopes SpotiTheme through Vector. For rootless installation, run:
+This installs the bundled release APK and enables/scopes SpotiTheme through Vector. On Windows you can double-click `install.bat`, which locates Git Bash or WSL and runs the same flow; double-clicking `install.sh` does nothing because Windows has no file association for shell scripts. For rootless installation, run:
 
 ```sh
 bash install.sh --rootless --check
@@ -36,7 +36,7 @@ For a rooted installation using only Android and Vector screens, see [Manual ins
 
 The default mode detects root. `--check` only checks the device, Spotify identity and selected framework/tool prerequisites. It does not build, install or change scope. Set `SPOTITHEME_SERIAL` when multiple devices are connected.
 
-Requirements: Bash, ADB, Python 3, a JDK compatible with the Gradle build, and the configured Android SDK. Rootless preparation also requires Android SDK `apksigner`; set `APKSIGNER` if it is not found in the SDK or on PATH. The module only supports Spotify **9.1.86.2432 / 146555520**, user 0. The installer refuses other versions rather than upgrading or downgrading Spotify.
+Requirements: Bash, ADB, Python 3, a JDK compatible with the Gradle build, and the configured Android SDK. Rootless preparation also requires Android SDK `apksigner`; set `APKSIGNER` if it is not found in the SDK or on PATH. The pinned LSPatch JAR is no longer stored in the repository: the first rootless run from a source checkout downloads `lspatch-v1.2-487-release.jar`, verifies its SHA-256 against `installer/vendor/lspatch-pin.env`, and caches it under `installer/vendor/` (git-ignored). See [vendor provenance](vendor/README.md). The module only supports Spotify **9.1.86.2432 / 146555520**, user 0. The installer refuses other versions rather than upgrading or downgrading Spotify.
 
 ## Root / Vector
 
@@ -52,7 +52,7 @@ The original and patched APKs remain available for review. Only after successful
 
 The module manager APK is installed separately so themes can be configured. Rootless preparation adds only the narrow provider-authority query for `com.spotitheme.settings`; it does not add `QUERY_ALL_PACKAGES`. On the Android 16 test handset, the same-signer split set updated in place, manager-selected Latte reached Spotify's hook, and Spotify remained outside Vector scope. The handset still has Magisk, so repeat acceptance on a separate truly-unrooted device. Do not enable a second root framework for the same patched target.
 
-The vendored patcher uses its built-in signing key by default. To use your own key:
+The patcher uses its built-in signing key by default. To use your own key:
 
 ```sh
 SPOTITHEME_KEYSTORE=/absolute/path/signing.jks SPOTITHEME_KEY_ALIAS=spotify ./installer/install.sh --rootless

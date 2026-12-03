@@ -17,8 +17,8 @@
     <th align="center">Catppuccin Latte · Home</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/catppuccin-mocha-home.png" alt="Spotify Home using Catppuccin Mocha" width="320"/></td>
-    <td align="center"><img src="docs/screenshots/catppuccin-latte-home.png" alt="Spotify Home using Catppuccin Latte" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-mocha-home.jpg" alt="Spotify Home using Catppuccin Mocha" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-latte-home.jpg" alt="Spotify Home using Catppuccin Latte" width="320"/></td>
   </tr>
 </table>
 
@@ -51,33 +51,33 @@ Some Spotify elements may keep their original colors. See <a href="docs/VALIDATI
     <th align="center">Latte · Expanded player</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/catppuccin-mocha-player.png" alt="Expanded Spotify player in Catppuccin Mocha" width="320"/></td>
-    <td align="center"><img src="docs/screenshots/catppuccin-latte-player.png" alt="Expanded Spotify player in Catppuccin Latte" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-mocha-player.jpg" alt="Expanded Spotify player in Catppuccin Mocha" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-latte-player.jpg" alt="Expanded Spotify player in Catppuccin Latte" width="320"/></td>
   </tr>
   <tr>
     <th align="center">Mocha · Theme manager</th>
     <th align="center">Latte · Theme manager</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/catppuccin-mocha-settings.png" alt="SpotiTheme manager showing 29 themes and regular Catppuccin Mocha selected" width="320"/></td>
-    <td align="center"><img src="docs/screenshots/catppuccin-latte-settings.png" alt="SpotiTheme manager using Catppuccin Latte" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-mocha-settings.jpg" alt="SpotiTheme manager showing 29 themes and regular Catppuccin Mocha selected" width="320"/></td>
+    <td align="center"><img src="docs/screenshots/catppuccin-latte-settings.jpg" alt="SpotiTheme manager using Catppuccin Latte" width="320"/></td>
   </tr>
 </table>
 
-<p align="center"><strong>Library · Mocha</strong><br/><img src="docs/screenshots/catppuccin-mocha-library.png" alt="Spotify Library album list in Catppuccin Mocha" width="320"/></p>
+<p align="center"><strong>Library · Mocha</strong><br/><img src="docs/screenshots/catppuccin-mocha-library.jpg" alt="Spotify Library album list in Catppuccin Mocha" width="320"/></p>
 
 ### Popular colorways
 
 <table align="center">
   <tr><th align="center">Dracula</th><th align="center">Rose Pine Dawn</th></tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/dracula-home.png" alt="Dracula theme on Spotify Home" width="280"/></td>
-    <td align="center"><img src="docs/screenshots/rose-pine-dawn-home.png" alt="Rose Pine Dawn theme on Spotify Home" width="280"/></td>
+    <td align="center"><img src="docs/screenshots/dracula-home.jpg" alt="Dracula theme on Spotify Home" width="280"/></td>
+    <td align="center"><img src="docs/screenshots/rose-pine-dawn-home.jpg" alt="Rose Pine Dawn theme on Spotify Home" width="280"/></td>
   </tr>
   <tr><th align="center">Tokyo Night</th><th align="center">Gruvbox Dark</th></tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/tokyo-night-home.png" alt="Tokyo Night theme on Spotify Home" width="280"/></td>
-    <td align="center"><img src="docs/screenshots/gruvbox-dark-home.png" alt="Gruvbox Dark theme on Spotify Home" width="280"/></td>
+    <td align="center"><img src="docs/screenshots/tokyo-night-home.jpg" alt="Tokyo Night theme on Spotify Home" width="280"/></td>
+    <td align="center"><img src="docs/screenshots/gruvbox-dark-home.jpg" alt="Gruvbox Dark theme on Spotify Home" width="280"/></td>
   </tr>
 </table>
 
@@ -126,18 +126,18 @@ Some Spotify elements may keep their original colors. See <a href="docs/VALIDATI
   <summary><strong>23 more palette previews</strong></summary>
   <br/>
   <table align="center">
-    <tr><td align="center" valign="top"><img src="docs/screenshots/ayu-dark-home.png" alt="Ayu Dark theme on Spotify Home" width="280"/><br/><strong>Ayu Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/ayu-mirage-home.png" alt="Ayu Mirage theme on Spotify Home" width="280"/><br/><strong>Ayu Mirage</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/catppuccin-frappe-home.png" alt="Catppuccin Frappe theme on Spotify Home" width="280"/><br/><strong>Catppuccin Frappe</strong></td><td align="center" valign="top"><img src="docs/screenshots/catppuccin-macchiato-home.png" alt="Catppuccin Macchiato theme on Spotify Home" width="280"/><br/><strong>Catppuccin Macchiato</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/catppuccin-home.png" alt="Catppuccin theme on Spotify Home" width="280"/><br/><strong>Catppuccin</strong></td><td align="center" valign="top"><img src="docs/screenshots/everforest-dark-home.png" alt="Everforest Dark theme on Spotify Home" width="280"/><br/><strong>Everforest Dark</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/everforest-light-home.png" alt="Everforest Light theme on Spotify Home" width="280"/><br/><strong>Everforest Light</strong></td><td align="center" valign="top"><img src="docs/screenshots/gruvbox-light-home.png" alt="Gruvbox Light theme on Spotify Home" width="280"/><br/><strong>Gruvbox Light</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/gruvbox-material-home.png" alt="Gruvbox Material theme on Spotify Home" width="280"/><br/><strong>Gruvbox Material</strong></td><td align="center" valign="top"><img src="docs/screenshots/kanagawa-dragon-home.png" alt="Kanagawa Dragon theme on Spotify Home" width="280"/><br/><strong>Kanagawa Dragon</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/kanagawa-wave-home.png" alt="Kanagawa Wave theme on Spotify Home" width="280"/><br/><strong>Kanagawa Wave</strong></td><td align="center" valign="top"><img src="docs/screenshots/monokai-pro-home.png" alt="Monokai Pro theme on Spotify Home" width="280"/><br/><strong>Monokai Pro</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/nord-light-home.png" alt="Nord Light theme on Spotify Home" width="280"/><br/><strong>Nord Light</strong></td><td align="center" valign="top"><img src="docs/screenshots/one-dark-home.png" alt="One Dark theme on Spotify Home" width="280"/><br/><strong>One Dark</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/ristretto-home.png" alt="Ristretto theme on Spotify Home" width="280"/><br/><strong>Ristretto</strong></td><td align="center" valign="top"><img src="docs/screenshots/rose-pine-dawn-home.png" alt="Rose Pine Dawn theme on Spotify Home" width="280"/><br/><strong>Rose Pine Dawn</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/rose-pine-moon-home.png" alt="Rose Pine Moon theme on Spotify Home" width="280"/><br/><strong>Rose Pine Moon</strong></td><td align="center" valign="top"><img src="docs/screenshots/rose-pine-home.png" alt="Rose Pine theme on Spotify Home" width="280"/><br/><strong>Rose Pine</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/solarized-dark-home.png" alt="Solarized Dark theme on Spotify Home" width="280"/><br/><strong>Solarized Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/solarized-light-home.png" alt="Solarized Light theme on Spotify Home" width="280"/><br/><strong>Solarized Light</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/spotify-dark-home.png" alt="Spotify Dark theme on Spotify Home" width="280"/><br/><strong>Spotify Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/synthwave-84-home.png" alt="Synthwave 84 theme on Spotify Home" width="280"/><br/><strong>Synthwave 84</strong></td></tr>
-    <tr><td align="center" valign="top"><img src="docs/screenshots/tokyo-night-storm-home.png" alt="Tokyo Night Storm theme on Spotify Home" width="280"/><br/><strong>Tokyo Night Storm</strong></td><td></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/ayu-dark-home.jpg" alt="Ayu Dark theme on Spotify Home" width="280"/><br/><strong>Ayu Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/ayu-mirage-home.jpg" alt="Ayu Mirage theme on Spotify Home" width="280"/><br/><strong>Ayu Mirage</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/catppuccin-frappe-home.jpg" alt="Catppuccin Frappe theme on Spotify Home" width="280"/><br/><strong>Catppuccin Frappe</strong></td><td align="center" valign="top"><img src="docs/screenshots/catppuccin-macchiato-home.jpg" alt="Catppuccin Macchiato theme on Spotify Home" width="280"/><br/><strong>Catppuccin Macchiato</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/catppuccin-home.jpg" alt="Catppuccin theme on Spotify Home" width="280"/><br/><strong>Catppuccin</strong></td><td align="center" valign="top"><img src="docs/screenshots/everforest-dark-home.jpg" alt="Everforest Dark theme on Spotify Home" width="280"/><br/><strong>Everforest Dark</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/everforest-light-home.jpg" alt="Everforest Light theme on Spotify Home" width="280"/><br/><strong>Everforest Light</strong></td><td align="center" valign="top"><img src="docs/screenshots/gruvbox-light-home.jpg" alt="Gruvbox Light theme on Spotify Home" width="280"/><br/><strong>Gruvbox Light</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/gruvbox-material-home.jpg" alt="Gruvbox Material theme on Spotify Home" width="280"/><br/><strong>Gruvbox Material</strong></td><td align="center" valign="top"><img src="docs/screenshots/kanagawa-dragon-home.jpg" alt="Kanagawa Dragon theme on Spotify Home" width="280"/><br/><strong>Kanagawa Dragon</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/kanagawa-wave-home.jpg" alt="Kanagawa Wave theme on Spotify Home" width="280"/><br/><strong>Kanagawa Wave</strong></td><td align="center" valign="top"><img src="docs/screenshots/monokai-pro-home.jpg" alt="Monokai Pro theme on Spotify Home" width="280"/><br/><strong>Monokai Pro</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/nord-light-home.jpg" alt="Nord Light theme on Spotify Home" width="280"/><br/><strong>Nord Light</strong></td><td align="center" valign="top"><img src="docs/screenshots/one-dark-home.jpg" alt="One Dark theme on Spotify Home" width="280"/><br/><strong>One Dark</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/ristretto-home.jpg" alt="Ristretto theme on Spotify Home" width="280"/><br/><strong>Ristretto</strong></td><td align="center" valign="top"><img src="docs/screenshots/rose-pine-dawn-home.jpg" alt="Rose Pine Dawn theme on Spotify Home" width="280"/><br/><strong>Rose Pine Dawn</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/rose-pine-moon-home.jpg" alt="Rose Pine Moon theme on Spotify Home" width="280"/><br/><strong>Rose Pine Moon</strong></td><td align="center" valign="top"><img src="docs/screenshots/rose-pine-home.jpg" alt="Rose Pine theme on Spotify Home" width="280"/><br/><strong>Rose Pine</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/solarized-dark-home.jpg" alt="Solarized Dark theme on Spotify Home" width="280"/><br/><strong>Solarized Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/solarized-light-home.jpg" alt="Solarized Light theme on Spotify Home" width="280"/><br/><strong>Solarized Light</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/spotify-dark-home.jpg" alt="Spotify Dark theme on Spotify Home" width="280"/><br/><strong>Spotify Dark</strong></td><td align="center" valign="top"><img src="docs/screenshots/synthwave-84-home.jpg" alt="Synthwave 84 theme on Spotify Home" width="280"/><br/><strong>Synthwave 84</strong></td></tr>
+    <tr><td align="center" valign="top"><img src="docs/screenshots/tokyo-night-storm-home.jpg" alt="Tokyo Night Storm theme on Spotify Home" width="280"/><br/><strong>Tokyo Night Storm</strong></td><td></td></tr>
   </table>
 </details>
 
@@ -216,7 +216,7 @@ Choose the setup that matches your device. Spotify **9.1.86.2432 / 146555520** m
 1. Download and extract <strong>SpotiTheme-installer-vMAJOR.MINOR.PATCH.tar.gz</strong> from <a href="https://github.com/Nerver-zip/SpotiTheme/releases/latest">GitHub Releases</a>.
 2. Install the host tools: Bash, ADB and Python 3. For rootless setup, also install JDK 21 and Android SDK build-tools 35.0.0 (<code>apksigner</code>).
 3. On your phone, enable USB debugging, connect it to the computer and approve the debugging prompt. Keep the supported Spotify version installed.
-4. Open a terminal in the extracted <code>SpotiTheme-installer</code> folder. Run the check and install commands for your setup below.
+4. Open a terminal in the extracted <code>SpotiTheme-installer</code> folder. On Windows you can double-click <code>install.bat</code> instead: it finds Git Bash or WSL and runs the installer for you (double-clicking <code>install.sh</code> does nothing, because Windows has no association for shell scripts). Run the check and install commands for your setup below.
 
 **Rooted with Vector** — installs the included SpotiTheme APK and configures its Vector scope:
 

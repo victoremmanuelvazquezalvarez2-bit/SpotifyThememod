@@ -227,7 +227,7 @@ def main() -> int:
     parser.add_argument("--theme", required=True, help='Exact theme label, e.g. "Catppuccin Mocha"')
     parser.add_argument("--view", required=True, choices=("home", "player", "library", "settings"))
     parser.add_argument("--serial", default=os.environ.get("SPOTITHEME_SERIAL", "17004dab"))
-    parser.add_argument("--output", type=Path, help="Optional output path; default is docs/screenshots/<theme>-<view>.png")
+    parser.add_argument("--output", type=Path, help="Optional output path; default is docs/screenshots/<theme>-<view>.jpg")
     parser.add_argument("--settle-seconds", type=float, default=3.0, help="Wait after navigation before capture")
     args = parser.parse_args()
 
@@ -236,7 +236,7 @@ def main() -> int:
         choose_theme(args.serial, args.theme)
         select_spotify_view(args.serial, args.view)
         time.sleep(max(0.0, args.settle_seconds))
-        destination = args.output or ROOT / "docs" / "screenshots" / f"{slug(args.theme)}-{args.view}.png"
+        destination = args.output or ROOT / "docs" / "screenshots" / f"{slug(args.theme)}-{args.view}.jpg"
         dimensions = optimized_capture(args.serial, destination)
     except (RuntimeError, subprocess.CalledProcessError, subprocess.TimeoutExpired, ET.ParseError) as exc:
         detail = getattr(exc, "stderr", b"")

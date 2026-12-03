@@ -15,6 +15,7 @@ while [[ $# -gt 0 ]]; do
     esac
     shift
 done
+say 'SpotiTheme installer'
 require_command python3
 select_device
 verify_spotify

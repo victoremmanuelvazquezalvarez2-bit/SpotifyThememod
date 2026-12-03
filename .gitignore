@@ -12,3 +12,7 @@ dist/
 
 __pycache__/
 *.py[cod]
+
+# Downloaded at install time; see installer/vendor/README.md
+installer/vendor/lspatch.jar
+installer/vendor/*.download

@@ -37,7 +37,13 @@ cp "$output" "$bundle/SpotiTheme.apk"
 cp scripts/install-prebuilt.sh "$bundle/install.sh"
 cp installer/install.sh installer/README.md "$bundle/installer/"
 cp installer/lib/*.sh installer/lib/*.py "$bundle/installer/lib/"
-cp installer/vendor/lspatch.jar installer/vendor/README.md installer/vendor/LSPatch-LICENSE "$bundle/installer/vendor/"
+mkdir -p "$bundle/installer/vendor"
+source installer/vendor/lspatch-pin.env
+curl -fL --retry 3 -o "$bundle/installer/vendor/lspatch.jar" "$LSPATCH_JAR_URL"
+[[ "$(sha256sum "$bundle/installer/vendor/lspatch.jar" | awk '{print $1}')" == "$LSPATCH_JAR_SHA256" ]] \
+    || { echo 'Downloaded LSPatch checksum mismatch' >&2; exit 1; }
+cp installer/vendor/README.md installer/vendor/LSPatch-LICENSE installer/vendor/lspatch-pin.env "$bundle/installer/vendor/"
+cp install.bat "$bundle/install.bat"
 cp LICENSE "$bundle/LICENSE"
 (cd "$bundle" && sha256sum SpotiTheme.apk > SHA256SUMS)
 tar -czf "dist/SpotiTheme-installer-${RELEASE_TAG}.tar.gz" -C "$signing_dir" SpotiTheme-installer

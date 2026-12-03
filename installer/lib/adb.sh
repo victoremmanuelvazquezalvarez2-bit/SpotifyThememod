@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 select_device() {
-    require_command adb
+    command -v adb >/dev/null || die 'adb is not installed or not on PATH. Install Android platform-tools (https://developer.android.com/tools/releases/platform-tools), then reopen this terminal.'
     local -a devices=()
     mapfile -t devices < <(adb devices | awk 'NR>1 && $2=="device" {print $1}')
     if [[ -n "${SPOTITHEME_SERIAL:-}" ]]; then

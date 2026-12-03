@@ -1,8 +1,37 @@
 #!/usr/bin/env bash
+INSTALLER="${INSTALLER:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)}"
+# shellcheck source=../vendor/lspatch-pin.env
+source "$INSTALLER/vendor/lspatch-pin.env"
+LSPATCH_JAR="$INSTALLER/vendor/lspatch.jar"
+
+lspatch_jar_checksum() { sha256sum "$1" | awk '{print $1}'; }
+
+ensure_lspatch_jar() {
+    if [[ -s "$LSPATCH_JAR" ]] && [[ "$(lspatch_jar_checksum "$LSPATCH_JAR")" == "$LSPATCH_JAR_SHA256" ]]; then
+        return 0
+    fi
+    local downloader=() temporary="$LSPATCH_JAR.download"
+    if command -v curl >/dev/null; then
+        downloader=(curl -fL --retry 3 -o)
+    elif command -v wget >/dev/null; then
+        downloader=(wget -q -O)
+    else
+        die 'curl or wget is required to download the pinned LSPatch jar.'
+    fi
+    mkdir -p "$INSTALLER/vendor"
+    say "Downloading pinned LSPatch $LSPATCH_RELEASE from $LSPATCH_PROJECT..."
+    "${downloader[@]}" "$temporary" "$LSPATCH_JAR_URL" || die 'Could not download the pinned LSPatch jar.'
+    [[ "$(lspatch_jar_checksum "$temporary")" == "$LSPATCH_JAR_SHA256" ]] \
+        || { rm -f "$temporary"; die 'Downloaded LSPatch checksum mismatch; refusing to install it.'; }
+    mv "$temporary" "$LSPATCH_JAR"
+    say 'Verified the pinned LSPatch jar checksum.'
+}
+
 verify_lspatch() {
     require_command java
     require_command python3
     require_command keytool
+    ensure_lspatch_jar
     if [[ -z "${APKSIGNER:-}" ]]; then
         if command -v apksigner >/dev/null; then APKSIGNER="$(command -v apksigner)";
         else
@@ -14,9 +43,6 @@ verify_lspatch() {
         fi
     fi
     [[ -x "$APKSIGNER" ]] || die 'Set APKSIGNER to the Android SDK apksigner executable.'
-    local actual
-    actual="$(sha256sum "$INSTALLER/vendor/lspatch.jar" | awk '{print $1}')"
-    [[ "$actual" == d238fdc414d121b7fa454d8b4ccf420df3a8c97d563761861ff92bd9c5da2165 ]] || die 'Vendored LSPatch checksum mismatch.'
 }
 install_rootless() {
     verify_lspatch
@@ -115,7 +141,7 @@ patch_split_set() {
         patch_inputs+=("$output")
     done
 
-    if ! java -jar "$INSTALLER/vendor/lspatch.jar" "${patch_inputs[@]}" -l 2 -m "$MODULE_APK" \
+    if ! java -jar "$LSPATCH_JAR" "${patch_inputs[@]}" -l 2 -m "$MODULE_APK" \
             "${signing[@]}" -o "$WORK/patched"; then
         rm -rf "$temporary_signing_dir"
         die 'LSPatch failed to prepare the split set.'
