@@ -95,6 +95,10 @@ public final class XposedLoader implements IXposedHookLoadPackage, IXposedHookIn
     private void initialize(Context context, Application application, ClassLoader loader) {
         long started = StartupMetrics.start();
         try {
+            if (Build.VERSION.SDK_INT < 28) {
+                ModuleLog.info("Android 9 (API 28) or newer is required; hooks skipped on API " + Build.VERSION.SDK_INT);
+                return;
+            }
             PackageInfo info = context.getPackageManager().getPackageInfo(SPOTIFY, 0);
             long code = Build.VERSION.SDK_INT >= 28 ? info.getLongVersionCode() : info.versionCode;
             if (!Profile_9_1_86_2432.supports(info.versionName, code)) {
@@ -133,7 +137,8 @@ public final class XposedLoader implements IXposedHookLoadPackage, IXposedHookIn
             new ExpandedBackgroundHook(runtime, profile).install();
             new RelatedVideoHook(runtime, profile).install();
             new PlayerActionsHook(runtime, profile).install();
-            new SongDnaHook(runtime, profile).install();
+            if (Build.VERSION.SDK_INT >= 29) new SongDnaHook(runtime, profile).install();
+            else ModuleLog.info("SongDNA tint skipped on API " + Build.VERSION.SDK_INT);
             new RepeatIconHook(runtime).install();
             new PlayerHeaderHook(runtime, profile).install();
             ModuleLog.info("Registration checkpoint=players elapsedMs="
