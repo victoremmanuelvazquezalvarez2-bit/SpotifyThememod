@@ -160,7 +160,7 @@ There is no runtime DexKit dependency or candidate-member scan. The profile name
 | Requirement   | Supported / tested value                                                                                                                                                     |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Spotify       | <strong>9.1.86.2432</strong>, version code <strong>146555520</strong> only                                                                                                   |
-| Android       | Module minimum: Android 9 / API 28 (runtime guard skips hooks below it). On-device validation was performed on <strong>Android 16 / API 36</strong>                                       |
+| Android       | Module supports Android 9 through 17 (API 28–37); below API 28 a runtime guard skips the hooks. On-device validation was performed on <strong>Android 16 / API 36</strong>                                       |
 | Rooted mode   | Magisk with Zygisk and an operational Vector installation                                                                                                                    |
 | Rootless mode | LSPatch, prepared with the CLI installer; Android 16/API 36 |
 | Theme files   | Version-1 JSON, UTF-8, at most 64 KiB per file; up to 128 files in the selected folder                                                                                       |
