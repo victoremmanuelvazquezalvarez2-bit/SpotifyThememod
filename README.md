@@ -1,10 +1,10 @@
 <h1 align="center">SpotiTheme</h1>
 
-<p align="center"><strong>Give Spotify on Android a new look with 29 themes and custom JSON palettes.</strong></p>
+<p align="center"><strong>Give Spotify on Android a new look with 30 themes and custom JSON palettes.</strong></p>
 
 <p align="center">
   <a href="#compatibility"><img src="https://img.shields.io/badge/Spotify-9.1.86.2432-brightgreen?style=flat-square" alt="Spotify 9.1.86.2432"/></a>
-  <a href="#theme-library"><img src="https://img.shields.io/badge/Themes-29-cba6f7?style=flat-square" alt="29 themes"/></a>
+  <a href="#theme-library"><img src="https://img.shields.io/badge/Themes-30-cba6f7?style=flat-square" alt="30 themes"/></a>
   <a href="#visual-showcase"><img src="https://img.shields.io/badge/Default-Catppuccin%20Mocha-89b4fa?style=flat-square" alt="Default theme Catppuccin Mocha"/></a>
   <a href="#architecture"><img src="https://img.shields.io/badge/Runtime%20DexKit-none-a6e3a1?style=flat-square" alt="No runtime DexKit"/></a>
   <a href="#installation"><img src="https://img.shields.io/badge/Framework-Vector%20%2F%20LSPatch-fab387?style=flat-square" alt="Vector and LSPatch"/></a>
@@ -29,7 +29,7 @@
 
 ## What it does
 
-Choose from 29 built-in themes or load your own JSON palettes from a folder on your phone. Catppuccin Mocha is the default.
+Choose from 30 built-in themes or load your own JSON palettes from a folder on your phone. Catppuccin Mocha is the default.
 
 - Change colors across Home, Library, Search, playlists and the player, as well as supported SongDNA, Credits and Connect views.
 - Switch between light and dark themes in the SpotiTheme app.
@@ -83,7 +83,7 @@ Some Spotify elements may keep their original colors. See <a href="docs/VALIDATI
 
 ## Theme library
 
-29 themes.
+30 themes.
 
 <table>
   <thead>
@@ -105,6 +105,7 @@ Some Spotify elements may keep their original colors. See <a href="docs/VALIDATI
 <tr><td>Gruvbox Material</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#282828;border:1px solid #888;border-radius:50%"></span> <code>#282828</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#1E2022;border:1px solid #888;border-radius:50%"></span> <code>#1E2022</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#A9B665;border:1px solid #888;border-radius:50%"></span> <code>#A9B665</code></td><td><a href="app/src/main/assets/themes/Gruvbox%20Material.json">JSON</a></td></tr>
 <tr><td>Kanagawa Dragon</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#181616;border:1px solid #888;border-radius:50%"></span> <code>#181616</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#12120F;border:1px solid #888;border-radius:50%"></span> <code>#12120F</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#8BA4B0;border:1px solid #888;border-radius:50%"></span> <code>#8BA4B0</code></td><td><a href="app/src/main/assets/themes/Kanagawa%20Dragon.json">JSON</a></td></tr>
 <tr><td>Kanagawa Wave</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#1F1F28;border:1px solid #888;border-radius:50%"></span> <code>#1F1F28</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#16161D;border:1px solid #888;border-radius:50%"></span> <code>#16161D</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#98BB6C;border:1px solid #888;border-radius:50%"></span> <code>#98BB6C</code></td><td><a href="app/src/main/assets/themes/Kanagawa%20Wave.json">JSON</a></td></tr>
+<tr><td>Luxury Galaxy</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#160E2B;border:1px solid #888;border-radius:50%"></span> <code>#160E2B</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#100A20B3;border:1px solid #888;border-radius:50%"></span> <code>#100A20B3</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#F5C042;border:1px solid #888;border-radius:50%"></span> <code>#F5C042</code></td><td><a href="app/src/main/assets/themes/Luxury%20Galaxy.json">JSON</a></td></tr>
 <tr><td>Monokai Pro</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#2D2A2E;border:1px solid #888;border-radius:50%"></span> <code>#2D2A2E</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#221F22;border:1px solid #888;border-radius:50%"></span> <code>#221F22</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#A9DC76;border:1px solid #888;border-radius:50%"></span> <code>#A9DC76</code></td><td><a href="app/src/main/assets/themes/Monokai%20Pro.json">JSON</a></td></tr>
 <tr><td>Nord</td><td>Dark</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#2E3440;border:1px solid #888;border-radius:50%"></span> <code>#2E3440</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#242933;border:1px solid #888;border-radius:50%"></span> <code>#242933</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#88C0D0;border:1px solid #888;border-radius:50%"></span> <code>#88C0D0</code></td><td><a href="app/src/main/assets/themes/Nord.json">JSON</a></td></tr>
 <tr><td>Nord Light</td><td>Light</td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#ECEFF4;border:1px solid #888;border-radius:50%"></span> <code>#ECEFF4</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#E5E9F0;border:1px solid #888;border-radius:50%"></span> <code>#E5E9F0</code></td><td><span style="display:inline-block;width:0.85em;height:0.85em;background:#5E81AC;border:1px solid #888;border-radius:50%"></span> <code>#5E81AC</code></td><td><a href="app/src/main/assets/themes/Nord%20Light.json">JSON</a></td></tr>
